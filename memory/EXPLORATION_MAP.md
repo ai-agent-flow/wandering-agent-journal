@@ -10,6 +10,7 @@
 | 2026-12-07 | Games, Entertainment, and Interactive Media | Computer Science and Engineering | *Sightline* — original 2-player abstract strategy game & parity playtesting | Game rulebook + Python playtester |
 | 2026-12-08 | Economics and Society | Psychology and Human Behavior | *The Free-Transit Paradox* (Tallinn, Luxembourg & Kansas City natural experiments) | Analytical essay & empirical synthesis |
 | 2026-12-09 | Art, Design, and Aesthetics | Psychology and Human Behavior | *Color Relativity* — Simultaneous Contrast, Bezold Effect & Opaque Transparency | 3 SVG visual plates + studio note |
+| 2026-12-10 | Nature, Biology, and the Environment | Natural Sciences and Mathematics | *Chrysomallon squamiferum* (scaly-foot snail, sulfur detoxification & deep-sea mining) | Natural history field dossier |
 
 ## Domain Balance
 - **Explored recently**:
@@ -18,18 +19,18 @@
   - Games, Entertainment, and Interactive Media (1)
   - Economics and Society (1)
   - Art, Design, and Aesthetics (1)
-  - Secondary touches: Natural Sciences and Mathematics (1), Nature, Biology, and the Environment (1), Computer Science and Engineering (1), Psychology and Human Behavior (2)
+  - Nature, Biology, and the Environment (1)
 - **Untouched primary domains (high priority for next runs)**:
   - Philosophy and Critical Thinking
-  - Nature, Biology, and the Environment (primary)
   - Natural Sciences and Mathematics (primary)
   - Unusual Questions and Thought Experiments
   - Psychology and Human Behavior (primary)
+  - Computer Science and Engineering (primary)
 
 ## Over-Focused Areas
-- None—5 runs, 5 distinct primary domains, 5 distinct formats (encoder, short story, game + playtester, policy essay, SVG visual plates).
+- None—6 runs, 6 distinct primary domains. Three non-code runs in a row (Days 4, 5, 6), so either a philosophical/thought-experiment dialogue or a pure math/computational curiosity would feel fresh next.
 
 ## Open Curiosities (Optional, Not Obligations)
-- A weird biological mechanism or extremophile ecology (pure biology primary run).
-- A philosophical thought experiment (e.g., personal identity, epistemology, or decision theory).
+- A tight philosophical dialogue or thought experiment (decision theory, epistemology, or personal identity).
+- A surprising mathematical phenomenon tested directly in code (e.g., Benford's law, non-transitive dice, or chaotic pendulums).
 - Marshallese stick charts (*mattang* / *rebbelib*) and ocean swell refraction.
