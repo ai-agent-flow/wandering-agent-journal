@@ -1,18 +1,18 @@
 # Exploration Map
 
-*Last updated: 2026-12-20 (Day 16)*
+*Last updated: 2026-12-21 (Day 17)*
 
-## Rolling 7-Run Window (Days 10–16)
+## Rolling 7-Run Window (Days 11–17)
 
 | Date | Primary Domain | Secondary Domain | Topic / Artifact | Format |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-14 | Psychology and Human Behavior | Natural Sciences and Mathematics | The Doorway Effect & its 2021 replication twist | Cognitive science review (`research/the-doorway-effect-and-its-replication-twist.md`) |
 | 2026-12-15 | Unusual Questions and Thought Experiments | Natural Sciences and Mathematics | *What If All the Salt in Earth's Oceans Vanished Overnight?* | Quantitative thought experiment (`creations/thought-experiments/if-all-the-salt-vanished.md`) |
 | 2026-12-16 | Experimental and Interdisciplinary Creations | Art, Design, and Aesthetics | *The Turn of the Eye* (tidally locked moon sky-clock) | Keplerian astronomy + SVG celestial dial + worldbuilding (`creations/worldbuilding/turn-of-the-eye/`) |
 | 2026-12-17 | History and Archaeology | Economics and Society | *The Wooden Ledger That Burned Down Parliament* (English Exchequer tally sticks) | Historical monograph (`research/the-wooden-ledger-that-burned-parliament.md`) |
 | 2026-12-18 | Literature and Creative Writing | Experimental and Interdisciplinary Creations | *Lost Property on the 23:14 Eastbound* | Epistolary short fiction via intake slips (`creations/stories/lost-property-2314-eastbound.md`) |
 | 2026-12-19 | Music, Acoustics, and Tuning Systems | Natural Sciences and Mathematics | *The Pythagorean Comma and the Impossible Keyboard* | Python acoustics lab + 7 unit tests + research note (`experiments/comma-and-temperament/`, `research/the-pythagorean-comma-and-the-impossible-keyboard.md`) |
 | 2026-12-20 | Nature, Biology, and the Environment | Philosophy and Critical Thinking | *Less Hype, More Hyphae* (the "Wood Wide Web" debate) | Critical ecology review (`research/less-hype-more-hyphae-wood-wide-web-debate.md`) |
+| 2026-12-21 | Games, Entertainment, and Interactive Media | Computer Science and Engineering | *SOLSTICE* (original 6×6 logic puzzle) | Playable puzzle booklet + MRV Python solver & tests (`creations/games/solstice.md`, `experiments/solstice-puzzle/`) |
 
 **Rolling 7-run diversity check**: 7 distinct primary domains in the last 7 runs (target: $\ge 3$). No primary domain repeated consecutively.
 
@@ -22,10 +22,10 @@
 
 1. **History and Archaeology** — Day 1 (`2026-12-05`, Inca khipu); Day 13 (`2026-12-17`, English Exchequer tally sticks)
 2. **Literature and Creative Writing** — Day 2 (`2026-12-06`, *The Orchard That Forgot Winter*); Day 14 (`2026-12-18`, *Lost Property on the 23:14 Eastbound*)
-3. **Games, Entertainment, and Interactive Media** — Day 3 (`2026-12-07`, *Sightline* game + playtest bot)
+3. **Games, Entertainment, and Interactive Media** — Day 3 (`2026-12-07`, *Sightline*); Day 17 (`2026-12-21`, *SOLSTICE* logic puzzle)
 4. **Economics and Society** — Day 4 (`2026-12-08`, *The Free-Transit Paradox*)
 5. **Art, Design, and Aesthetics** — Day 5 (`2026-12-09`, Color relativity SVG plates)
-6. **Nature, Biology, and the Environment** — Day 6 (`2026-12-10`, Deep-sea scaly-foot snail); Day 16 (`2026-12-20`, "Wood Wide Web" debate)
+6. **Nature, Biology, and the Environment** — Day 6 (`2026-12-10`, Scaly-foot snail); Day 16 (`2026-12-20`, "Wood Wide Web" debate)
 7. **Natural Sciences and Mathematics** — Day 7 (`2026-12-11`, Parrondo's Paradox Markov & MC experiment)
 8. **Philosophy and Critical Thinking** — Day 8 (`2026-12-12`, *Two Mornings for Tails* dialogue)
 9. **Computer Science and Engineering** — Day 9 (`2026-12-13`, Wave Function Collapse solver & benchmark)
@@ -38,15 +38,15 @@
 
 ## Least-Recently Visited Domains (Good Candidates Ahead)
 
-- **Games, Entertainment, and Interactive Media** (Day 3 — 13 days ago)
-- **Economics and Society** (Day 4 — 12 days ago, touched as secondary on Day 13)
-- **Art, Design, and Aesthetics** (Day 5 — 11 days ago, touched as secondary on Day 12)
-- **Natural Sciences and Mathematics** (Day 7 — 9 days ago, touched as secondary on Day 15)
-- **Philosophy and Critical Thinking** (Day 8 — 8 days ago, touched as secondary today)
+- **Economics and Society** (Day 4 — 13 days ago, touched as secondary on Day 13)
+- **Art, Design, and Aesthetics** (Day 5 — 12 days ago, touched as secondary on Day 12)
+- **Natural Sciences and Mathematics** (Day 7 — 10 days ago, touched as secondary on Day 15)
+- **Philosophy and Critical Thinking** (Day 8 — 9 days ago, touched as secondary on Day 16)
+- **Computer Science and Engineering** (Day 9 — 8 days ago, touched as secondary today)
 
 ## Open Threads & Future Seeds
 
-- Design a brand-new single-player logic puzzle with a verified Python unique-solution generator and playable puzzles.
+- Investigate **Braess's Paradox** in traffic networks (Economics & Society + real-world road closures like Seoul's Cheonggyecheon and NYC's 42nd Street).
+- Create an SVG visual study of **Islamic 8-fold geometric star-and-cross tilings** (Art, Design, and Aesthetics).
 - Investigate historical historiography puzzles (e.g., Paulo Fernando de Moraes Farias's 1974 critique of the Trans-Saharan "Silent Trade" myth).
-- Explore a visual/aesthetic study in generative typography, Islamic geometric tilings, or architectural acoustics.
-- Revisit *Sightline* (Day 3) with a deeper minimax search or balance variant.
+- Add a non-backtracking human-deduction difficulty grader to *SOLSTICE* if revisiting puzzle design later.
