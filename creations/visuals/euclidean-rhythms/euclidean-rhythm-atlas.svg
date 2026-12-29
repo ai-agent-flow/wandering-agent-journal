@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="960" height="720" fill="url(#bgGrad)"/>
+  <rect x="16" y="16" width="928" height="688" rx="14" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="480" y="54" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="24" font-weight="bold">Euclidean Rhythms: Geometry of Maximally Even Timelines</text>
+  <text x="480" y="78" text-anchor="middle" fill="#94A3B8" font-family="Helvetica, Arial, sans-serif" font-size="13">Bjorklund (2003) / Toussaint (2005) — k onsets spaced as evenly as possible across n cyclic steps (step 0 at 12 o'clock, clockwise)</text>
+  <rect x="46" y="113" width="268" height="270" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="180" cy="235" r="84.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="180.00,151.00 239.40,294.40 96.00,235.00" fill="rgba(245, 158, 11, 0.16)" stroke="#F59E0B" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="180" y1="235" x2="180.00" y2="151.00" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="180.00" cy="151.00" r="6.2" fill="#F59E0B" stroke="#F8FAFC" stroke-width="1.6"/>
+  <circle cx="239.40" cy="175.60" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="264.00" cy="235.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="239.40" cy="294.40" r="5.2" fill="#F59E0B" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="180.00" cy="319.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="120.60" cy="294.40" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="96.00" cy="235.00" r="5.2" fill="#F59E0B" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="120.60" cy="175.60" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <text x="180" y="239" text-anchor="middle" fill="#E2E8F0" font-family="Menlo, Consolas, monospace" font-size="12">(3-3-2)</text>
+  <text x="180" y="347" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="15" font-weight="bold">E(3, 8) — Tresillo</text>
+  <text x="180" y="367" text-anchor="middle" fill="#94A3B8" font-family="Helvetica, Arial, sans-serif" font-size="11.5">Cuba / Habanera / Reggaeton</text>
+  <rect x="346" y="113" width="268" height="270" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="480" cy="235" r="84.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="480.00,151.00 564.00,235.00 539.40,294.40 420.60,294.40 396.00,235.00" fill="rgba(56, 189, 248, 0.16)" stroke="#38BDF8" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="480" y1="235" x2="480.00" y2="151.00" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="480.00" cy="151.00" r="6.2" fill="#38BDF8" stroke="#F8FAFC" stroke-width="1.6"/>
+  <circle cx="539.40" cy="175.60" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="564.00" cy="235.00" r="5.2" fill="#38BDF8" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="539.40" cy="294.40" r="5.2" fill="#38BDF8" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="480.00" cy="319.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="420.60" cy="294.40" r="5.2" fill="#38BDF8" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="396.00" cy="235.00" r="5.2" fill="#38BDF8" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="420.60" cy="175.60" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <text x="480" y="239" text-anchor="middle" fill="#E2E8F0" font-family="Menlo, Consolas, monospace" font-size="12">(2-1-2-1-2)</text>
+  <text x="480" y="347" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="15" font-weight="bold">E(5, 8) — Cinquillo</text>
+  <text x="480" y="367" text-anchor="middle" fill="#94A3B8" font-family="Helvetica, Arial, sans-serif" font-size="11.5">Cuba / Early Jazz / Rockabilly</text>
+  <rect x="646" y="113" width="268" height="270" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="780" cy="235" r="84.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="780.00,151.00 864.00,235.00 822.00,307.75 707.25,277.00 707.25,193.00" fill="rgba(167, 139, 250, 0.16)" stroke="#A78BFA" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="780" y1="235" x2="780.00" y2="151.00" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="780.00" cy="151.00" r="6.2" fill="#A78BFA" stroke="#F8FAFC" stroke-width="1.6"/>
+  <circle cx="822.00" cy="162.25" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="852.75" cy="193.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="864.00" cy="235.00" r="5.2" fill="#A78BFA" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="852.75" cy="277.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="822.00" cy="307.75" r="5.2" fill="#A78BFA" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="780.00" cy="319.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="738.00" cy="307.75" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="707.25" cy="277.00" r="5.2" fill="#A78BFA" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="696.00" cy="235.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="707.25" cy="193.00" r="5.2" fill="#A78BFA" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="738.00" cy="162.25" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <text x="780" y="239" text-anchor="middle" fill="#E2E8F0" font-family="Menlo, Consolas, monospace" font-size="12">(3-2-3-2-2)</text>
+  <text x="780" y="347" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="15" font-weight="bold">E(5, 12) — Pentatonic</text>
+  <text x="780" y="367" text-anchor="middle" fill="#94A3B8" font-family="Helvetica, Arial, sans-serif" font-size="11.5">Venda Timeline &amp; Black Keys</text>
+  <rect x="46" y="413" width="268" height="270" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="180" cy="535" r="84.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="180.00,451.00 252.75,493.00 264.00,535.00 222.00,607.75 138.00,607.75 107.25,577.00 107.25,493.00" fill="rgba(52, 211, 153, 0.16)" stroke="#34D399" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="180" y1="535" x2="180.00" y2="451.00" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="180.00" cy="451.00" r="6.2" fill="#34D399" stroke="#F8FAFC" stroke-width="1.6"/>
+  <circle cx="222.00" cy="462.25" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="252.75" cy="493.00" r="5.2" fill="#34D399" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="264.00" cy="535.00" r="5.2" fill="#34D399" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="252.75" cy="577.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="222.00" cy="607.75" r="5.2" fill="#34D399" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="180.00" cy="619.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="138.00" cy="607.75" r="5.2" fill="#34D399" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="107.25" cy="577.00" r="5.2" fill="#34D399" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="96.00" cy="535.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="107.25" cy="493.00" r="5.2" fill="#34D399" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="138.00" cy="462.25" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <text x="180" y="539" text-anchor="middle" fill="#E2E8F0" font-family="Menlo, Consolas, monospace" font-size="12">(2-1-2-2-1-2-2)</text>
+  <text x="180" y="647" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="15" font-weight="bold">E(7, 12) — 12/8 Bell</text>
+  <text x="180" y="667" text-anchor="middle" fill="#94A3B8" font-family="Helvetica, Arial, sans-serif" font-size="11.5">West Africa &amp; Major Scale</text>
+  <rect x="346" y="413" width="268" height="270" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="480" cy="535" r="84.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="480.00,451.00 557.61,502.85 539.40,594.40 447.85,612.61 396.00,535.00" fill="rgba(251, 113, 133, 0.16)" stroke="#FB7185" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="480" y1="535" x2="480.00" y2="451.00" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="480.00" cy="451.00" r="6.2" fill="#FB7185" stroke="#F8FAFC" stroke-width="1.6"/>
+  <circle cx="512.15" cy="457.39" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="539.40" cy="475.60" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="557.61" cy="502.85" r="5.2" fill="#FB7185" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="564.00" cy="535.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="557.61" cy="567.15" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="539.40" cy="594.40" r="5.2" fill="#FB7185" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="512.15" cy="612.61" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="480.00" cy="619.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="447.85" cy="612.61" r="5.2" fill="#FB7185" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="420.60" cy="594.40" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="402.39" cy="567.15" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="396.00" cy="535.00" r="5.2" fill="#FB7185" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="402.39" cy="502.85" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="420.60" cy="475.60" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="447.85" cy="457.39" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <text x="480" y="539" text-anchor="middle" fill="#E2E8F0" font-family="Menlo, Consolas, monospace" font-size="12">(3-3-3-3-4)</text>
+  <text x="480" y="647" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="15" font-weight="bold">E(5, 16) — Bossa-Nova</text>
+  <text x="480" y="667" text-anchor="middle" fill="#94A3B8" font-family="Helvetica, Arial, sans-serif" font-size="11.5">Brazilian Necklace (Rotated)</text>
+  <rect x="646" y="413" width="268" height="270" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="780" cy="535" r="84.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="780.00,451.00 857.61,502.85 857.61,567.15 812.15,612.61 720.60,594.40 696.00,535.00 720.60,475.60" fill="rgba(251, 191, 36, 0.16)" stroke="#FBBF24" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="780" y1="535" x2="780.00" y2="451.00" stroke="#475569" stroke-width="1" stroke-dasharray="3,3"/>
+  <circle cx="780.00" cy="451.00" r="6.2" fill="#FBBF24" stroke="#F8FAFC" stroke-width="1.6"/>
+  <circle cx="812.15" cy="457.39" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="839.40" cy="475.60" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="857.61" cy="502.85" r="5.2" fill="#FBBF24" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="864.00" cy="535.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="857.61" cy="567.15" r="5.2" fill="#FBBF24" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="839.40" cy="594.40" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="812.15" cy="612.61" r="5.2" fill="#FBBF24" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="780.00" cy="619.00" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="747.85" cy="612.61" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="720.60" cy="594.40" r="5.2" fill="#FBBF24" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="702.39" cy="567.15" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="696.00" cy="535.00" r="5.2" fill="#FBBF24" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="702.39" cy="502.85" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <circle cx="720.60" cy="475.60" r="5.2" fill="#FBBF24" stroke="#0B1120" stroke-width="1.6"/>
+  <circle cx="747.85" cy="457.39" r="3.0" fill="#1E293B" stroke="#64748B" stroke-width="1.0"/>
+  <text x="780" y="539" text-anchor="middle" fill="#E2E8F0" font-family="Menlo, Consolas, monospace" font-size="12">(3-2-2-3-2-2-2)</text>
+  <text x="780" y="647" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="15" font-weight="bold">E(7, 16) — Samba</text>
+  <text x="780" y="667" text-anchor="middle" fill="#94A3B8" font-family="Helvetica, Arial, sans-serif" font-size="11.5">Brazilian Necklace (Rotated)</text>
+  <text x="480" y="694" text-anchor="middle" fill="#64748B" font-family="Menlo, Consolas, monospace" font-size="11">Generated &amp; verified for Clough-Douthett maximal evenness by experiments/euclidean-rhythms/euclidean_rhythms.py</text>
+</svg>
